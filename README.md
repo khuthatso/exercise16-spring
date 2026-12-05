@@ -2,7 +2,7 @@
 
 - `first-project-java-spring/`  Task 1 (Controller, @ResponseBody, Thymeleaf view)
   Run, then open: http://localhost:8080/  and  http://localhost:8080/greeting?name=Vistula
-  (replace static/images/vistula.png with the real Vistula logo)
+  
 
 - `first-rest-api-spring/`  Task 2.A - 2.H (REST API, Swagger, exceptions, PUT, GET all, DELETE, H2 + JPA)
   Swagger UI : http://localhost:8080/swagger-ui/index.html
