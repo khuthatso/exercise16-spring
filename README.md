@@ -1,4 +1,4 @@
-# Exercise 16 - First two Spring Framework apps
+# Exercise 16 - My First two Spring Framework apps
 
 - `first-project-java-spring/`  Task 1 (Controller, @ResponseBody, Thymeleaf view)
   Run, then open: http://localhost:8080/  and  http://localhost:8080/greeting?name=Vistula
