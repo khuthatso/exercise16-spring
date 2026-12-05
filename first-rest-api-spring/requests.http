@@ -1,0 +1,23 @@
+### Create (expect 201 Created)
+POST http://localhost:8080/api/v1/products
+Content-Type: application/json
+
+{ "name": "First product" }
+
+### Get one (expect 200)
+GET http://localhost:8080/api/v1/products/1
+
+### Get all (expect 200)
+GET http://localhost:8080/api/v1/products
+
+### Update (expect 200)
+PUT http://localhost:8080/api/v1/products/1
+Content-Type: application/json
+
+{ "name": "First product after update" }
+
+### Delete (expect 204)
+DELETE http://localhost:8080/api/v1/products/1
+
+### Not found (expect 404 + {"message":"Product with 99 not found"})
+GET http://localhost:8080/api/v1/products/99
