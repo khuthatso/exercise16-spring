@@ -4,7 +4,6 @@ import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 public class UpdateProductRequest extends ProductRequest {
-
     private final Long id;
 
     @JsonCreator

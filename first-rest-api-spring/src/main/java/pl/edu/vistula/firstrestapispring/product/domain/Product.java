@@ -6,13 +6,11 @@ import jakarta.persistence.Id;
 
 @Entity(name = "products")
 public class Product {
-
     @Id
     @GeneratedValue
     private Long id;
     private String name;
 
-    // required by Hibernate/JPA
     public Product() {
     }
 

@@ -12,7 +12,6 @@ import pl.edu.vistula.firstrestapispring.shared.api.response.ErrorMessageRespons
 
 @ControllerAdvice
 public class ProductExceptionAdvisor {
-
     private static final Logger LOG = LoggerFactory.getLogger(ProductExceptionAdvisor.class);
 
     @ExceptionHandler(ProductNotFoundException.class)

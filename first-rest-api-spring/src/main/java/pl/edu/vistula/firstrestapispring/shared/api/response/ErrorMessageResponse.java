@@ -1,7 +1,6 @@
 package pl.edu.vistula.firstrestapispring.shared.api.response;
 
 public class ErrorMessageResponse {
-
     private final String message;
 
     public ErrorMessageResponse(String message) {

@@ -6,5 +6,4 @@ import pl.edu.vistula.firstrestapispring.product.domain.Product;
 
 @Repository
 public interface ProductRepository extends JpaRepository<Product, Long> {
-
 }

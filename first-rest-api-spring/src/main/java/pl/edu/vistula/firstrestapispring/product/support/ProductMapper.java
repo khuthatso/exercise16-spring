@@ -8,7 +8,6 @@ import pl.edu.vistula.firstrestapispring.product.domain.Product;
 
 @Component
 public class ProductMapper {
-
     public Product toProduct(ProductRequest productRequest) {
         return new Product(productRequest.getName());
     }
